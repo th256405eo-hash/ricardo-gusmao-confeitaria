@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Gusmão Confeitaria e Cafeteria | Santo Antônio, Belo Horizonte</title>
+  <meta name="description" content="Confeitaria autoral e cafés especiais no coração do Santo Antônio, BH. Doces artesanais, bolos festivos, tortas finas e cafés preparados na hora na R. Leopoldina, 161." />
+  <meta name="keywords" content="confeitaria Belo Horizonte, cafeteria Santo Antônio BH, bolos sob encomenda BH, tortas finas Belo Horizonte, Ricardo Gusmão Confeitaria, café especial Santo Antônio" />
+  <meta name="author" content="Ricardo Gusmão Confeitaria e Cafeteria" />
+  <meta name="theme-color" content="#2D1B14" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Ricardo Gusmão Confeitaria e Cafeteria | Santo Antônio, BH" />
+  <meta property="og:description" content="Doces artesanais, bolos festivos, tortas finas e cafés preparados na hora no coração do Santo Antônio, Belo Horizonte." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=85" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ricardo Gusmão Confeitaria e Cafeteria" />
+  <meta name="twitter:description" content="Alta confeitaria artesanal e cafés especiais na R. Leopoldina, 161 – Santo Antônio, BH." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Bakery", "CafeOrCoffeeShop"],
+    "name": "Ricardo Gusmão Confeitaria e Cafeteria",
+    "description": "Confeitaria autoral e cafés especiais no coração do Santo Antônio, Belo Horizonte. Doces artesanais, bolos festivos, tortas finas e cafés preparados na hora.",
+    "image": "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1200&q=85",
+    "telephone": "+55-31-99445-0218",
+    "priceRange": "$$",
+    "servesCuisine": ["Confeitaria Artesanal", "Cafeteria", "Sobremesas", "Bolos e Tortas"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Leopoldina, 161",
+      "addressLocality": "Belo Horizonte",
+      "addressRegion": "MG",
+      "postalCode": "30330-230",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "320"
+    },
+    "sameAs": [
+      "https://www.instagram.com/ricardogusmaoconfeitaria"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span class="steam steam-1"></span>
+        <span class="steam steam-2"></span>
+        <span class="steam steam-3"></span>
+        <i data-lucide="coffee" aria-hidden="true"></i>
+      </div>
+      <p class="preloader-brand">Ricardo Gusmão</p>
+      <span class="preloader-sub">Confeitaria &amp; Cafeteria</span>
+    </div>
+  </div>
+
+  <!-- Navbar Fixa -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand-logo" aria-label="Ricardo Gusmão Confeitaria e Cafeteria - Início">
+        <span class="brand-name">Ricardo Gusmão</span>
+        <span class="brand-tagline">Confeitaria &amp; Cafeteria</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#essencia">A Confeitaria</a>
+        <a href="#cardapio">Cardápio &amp; Encomendas</a>
+        <a href="#cafes">Cafés Especiais</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#visite-nos">Visite-nos</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" class="icon-btn nav-insta" aria-label="Instagram @ricardogusmaoconfeitaria">
+          <i data-lucide="instagram"></i>
+        </a>
+        <button type="button" class="bag-trigger" id="navBagBtn" aria-label="Abrir sacola de encomendas">
+          <i data-lucide="shopping-bag"></i>
+          <span class="bag-count" id="navBagCount">0</span>
+        </button>
+        <a href="https://wa.me/5531994450218?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda%20na%20Ricardo%20Gusm%C3%A3o%20Confeitaria." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">
+          <i data-lucide="message-circle"></i>
+          <span>Encomendar no WhatsApp</span>
+        </a>
+        <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <nav class="mobile-nav-links" aria-label="Navegação mobile">
+        <a href="#essencia">A Confeitaria</a>
+        <a href="#cardapio">Cardápio &amp; Encomendas</a>
+        <a href="#cafes">Cafés Especiais</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#visite-nos">Visite-nos</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <div class="status-pill" data-live-status>
+          <span class="status-dot"></span>
+          <span class="status-text">Verificando horário...</span>
+        </div>
+        <a href="https://wa.me/5531994450218?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda%20na%20Ricardo%20Gusm%C3%A3o%20Confeitaria." target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-full">
+          <i data-lucide="message-circle"></i>
+          <span>Encomendar no WhatsApp</span>
+        </a>
+        <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" class="mobile-insta-link">
+          <i data-lucide="instagram"></i>
+          <span>@ricardogusmaoconfeitaria</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section (100vh) -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1920&q=85" alt="" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badges stagger-item">
+          <span class="rating-badge">
+            <span class="stars">★ 4,9 no Google</span>
+            <span class="sep">•</span>
+            <span>R. Leopoldina, 161 – Santo Antônio, BH</span>
+          </span>
+          <div class="status-pill status-pill-hero" data-live-status>
+            <span class="status-dot"></span>
+            <span class="status-text">Verificando horário...</span>
+          </div>
+        </div>
+
+        <h1 class="hero-title stagger-item">
+          Confeitaria autoral e cafés especiais no coração do <em>Santo Antônio</em>.
+        </h1>
+
+        <p class="hero-subtitle stagger-item">
+          Doces artesanais, bolos festivos, tortas finas e cafés preparados na hora para adoçar seu dia ou celebrar momentos únicos.
+        </p>
+
+        <div class="hero-actions stagger-item">
+          <a href="#cardapio" class="btn btn-accent btn-lg">
+            <span>Explorar Cardápio</span>
+            <i data-lucide="arrow-down-right"></i>
+          </a>
+          <a href="https://wa.me/5531994450218?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            <i data-lucide="message-circle"></i>
+            <span>Pedir pelo WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#essencia" class="scroll-cue" aria-label="Rolar para conhecer a confeitaria">
+        <span>Descubra</span>
+        <i data-lucide="chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- Faixa Marquee Infinita -->
+    <div class="marquee-band" aria-label="Destaques da Ricardo Gusmão Confeitaria">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>• Confeitaria Artesanal</span>
+          <span>• Bolos &amp; Tortas Sob Encomenda</span>
+          <span>• Cafés Especiais</span>
+          <span>• Santo Antônio, BH</span>
+          <span>• @ricardogusmaoconfeitaria</span>
+          <span>• Confeitaria Artesanal</span>
+          <span>• Bolos &amp; Tortas Sob Encomenda</span>
+          <span>• Cafés Especiais</span>
+          <span>• Santo Antônio, BH</span>
+          <span>• @ricardogusmaoconfeitaria</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>• Confeitaria Artesanal</span>
+          <span>• Bolos &amp; Tortas Sob Encomenda</span>
+          <span>• Cafés Especiais</span>
+          <span>• Santo Antônio, BH</span>
+          <span>• @ricardogusmaoconfeitaria</span>
+          <span>• Confeitaria Artesanal</span>
+          <span>• Bolos &amp; Tortas Sob Encomenda</span>
+          <span>• Cafés Especiais</span>
+          <span>• Santo Antônio, BH</span>
+          <span>• @ricardogusmaoconfeitaria</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seção Nossa Essência -->
+    <section class="section essence-section" id="essencia">
+      <div class="container">
+        <div class="essence-grid">
+          <div class="essence-media reveal">
+            <div class="essence-photo-frame">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Produção artesanal de confeitaria na Ricardo Gusmão" loading="lazy" />
+            </div>
+            <div class="rotating-seal" aria-label="Feito com Afeto em BH">
+              <svg viewBox="0 0 120 120" class="seal-svg" aria-hidden="true">
+                <defs>
+                  <path id="sealCircle" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+                </defs>
+                <text>
+                  <textPath href="#sealCircle" startOffset="0%">
+                    • FEITO COM AFETO EM BH • ALTA CONFEITARIA
+                  </textPath>
+                </text>
+              </svg>
+              <div class="seal-center">
+                <i data-lucide="sparkles"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="essence-content reveal">
+            <span class="section-eyebrow">Nossa Essência</span>
+            <h2 class="section-title">Técnica de alta confeitaria com o acolhimento de uma casa mineira.</h2>
+            <p class="section-lead">
+              Na <strong>Ricardo Gusmão Confeitaria e Cafeteria</strong>, cada receita nasce do equilíbrio entre técnica apurada, tempo de preparo respeitado e afeto genuíno. Da escolha do chocolate belga à extração de grãos especiais de Minas Gerais, cuidamos de cada detalhe para transformar pausas cotidianas e grandes celebrações em memórias inesquecíveis.
+            </p>
+            <p class="section-text">
+              Localizada na charmosa Rua Leopoldina, no Santo Antônio, nossa casa convida você a desacelerar: seja para saborear uma fatia recém-saída da vitrine com um espresso perfeito ou para planejar o bolo dos sonhos do seu próximo evento.
+            </p>
+
+            <div class="pillars-grid">
+              <article class="pillar-card">
+                <div class="pillar-icon">
+                  <i data-lucide="award"></i>
+                </div>
+                <h3>Ingredientes Selecionados</h3>
+                <p>Manteiga de primeira, chocolates nobres, frutas frescas da estação e zero atalhos industriais.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon">
+                  <i data-lucide="cake-slice"></i>
+                </div>
+                <h3>Encomendas Sob Medida</h3>
+                <p>Bolos festivos, tortas inteiras e caixas de doces finos personalizados para sua celebração.</p>
+              </article>
+
+              <article class="pillar-card">
+                <div class="pillar-icon">
+                  <i data-lucide="coffee"></i>
+                </div>
+                <h3>Cafeteria Acolhedora</h3>
+                <p>Ambiente intimista no Santo Antônio com cafés especiais moídos na hora e atendimento próximo.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Cardápio Interativo + Sacola -->
+    <section class="section menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Cardápio &amp; Encomendas</span>
+          <h2 class="section-title">Criações da nossa vitrine e sob encomenda</h2>
+          <p class="section-lead">
+            Monte sua sacola com seus doces, tortas e cafés favoritos e envie seu pedido diretamente para o nosso WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filtros Animados -->
+        <div class="menu-filters reveal" role="tablist" aria-label="Filtrar cardápio por categoria">
+          <button type="button" class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button type="button" class="filter-btn" data-filter="bolos" role="tab" aria-selected="false">Bolos &amp; Tortas</button>
+          <button type="button" class="filter-btn" data-filter="doces" role="tab" aria-selected="false">Doces &amp; Sobremesas</button>
+          <button type="button" class="filter-btn" data-filter="cafes" role="tab" aria-selected="false">Cafés &amp; Salgados</button>
+        </div>
+
+        <!-- Grid de Produtos (renderizado via JS) -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <!-- Destaque Cafés Especiais -->
+        <div class="coffee-feature reveal" id="cafes">
+          <div class="coffee-feature-content">
+            <span class="badge-terracota">Cafeteria Especial</span>
+            <h3>Grãos especiais de Minas preparados na hora</h3>
+            <p>
+              Harmonize seu doce favorito com espressos encorpados, cappuccinos aveludados, coados aromáticos e chás artesanais. Nossa carta de cafés celebra produtores mineiros com torra fresca semanal.
+            </p>
+            <div class="coffee-highlights">
+              <span><i data-lucide="check-circle-2"></i> Espresso &amp; Cappuccino Cremoso</span>
+              <span><i data-lucide="check-circle-2"></i> Métodos Coados (V60 &amp; Prensa)</span>
+              <span><i data-lucide="check-circle-2"></i> Opções Geladas &amp; Leite Vegetal</span>
+            </div>
+          </div>
+          <div class="coffee-feature-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Cafés especiais preparados na Ricardo Gusmão Cafeteria" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria Bento Grid & Vitrine Instagram -->
+    <section class="section gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Galeria de Criações</span>
+          <h2 class="section-title">Um olhar sobre a nossa vitrine</h2>
+          <p class="section-lead">
+            Clique em qualquer fotografia para ampliar os detalhes das nossas texturas, acabamentos e cafés.
+          </p>
+        </div>
+
+        <div class="bento-grid reveal" id="galleryGrid">
+          <figure class="bento-item bento-large" data-lightbox-index="0" tabindex="0" role="button" aria-label="Ampliar foto: Sobremesas autorais em camadas">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1000&q=85" alt="Sobremesas autorais em camadas com frutas frescas" loading="lazy" />
+            <figcaption>
+              <span>Sobremesas em Camadas</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-item" data-lightbox-index="1" tabindex="0" role="button" aria-label="Ampliar foto: Latte art em café especial">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=85" alt="Xícara de café especial com latte art" loading="lazy" />
+            <figcaption>
+              <span>Latte Art &amp; Torra Fresca</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-item" data-lightbox-index="2" tabindex="0" role="button" aria-label="Ampliar foto: Confeitaria festiva personalizada">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=800&q=85" alt="Doces finos e bolos decorados artesanalmente" loading="lazy" />
+            <figcaption>
+              <span>Acabamento Artesanal</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-item bento-wide" data-lightbox-index="3" tabindex="0" role="button" aria-label="Ampliar foto: Vitrine de tortas e bolos">
+            <img src="https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=1000&q=85" alt="Vitrine fresca de doces e bolos especiais" loading="lazy" />
+            <figcaption>
+              <span>Vitrine Fresca Todos os Dias</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-item" data-lightbox-index="4" tabindex="0" role="button" aria-label="Ampliar foto: Massa folhada na manteiga">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=85" alt="Croissants dourados e folhados recém-assados" loading="lazy" />
+            <figcaption>
+              <span>Folhados na Manteiga</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="bento-item" data-lightbox-index="5" tabindex="0" role="button" aria-label="Ampliar foto: Bolo de frutas vermelhas">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=85" alt="Fatia de bolo artesanal com frutas vermelhas" loading="lazy" />
+            <figcaption>
+              <span>Frutas da Estação</span>
+              <i data-lucide="maximize-2"></i>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Bloco Vitrine Instagram -->
+        <div class="instagram-banner reveal">
+          <div class="instagram-banner-text">
+            <span class="insta-handle">
+              <i data-lucide="instagram"></i>
+              @ricardogusmaoconfeitaria
+            </span>
+            <h3>Acompanhe as vitrines do dia no nosso Instagram</h3>
+            <p>
+              Todos os dias mostramos em primeira mão os bolos que acabaram de sair da cozinha, sabores sazonais, bastidores da confeitaria e novidades da cafeteria.
+            </p>
+          </div>
+          <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+            <i data-lucide="instagram"></i>
+            <span>Seguir @ricardogusmaoconfeitaria no Instagram</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos de Clientes (Carrossel Interativo) -->
+    <section class="section testimonials-section" id="avaliacoes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Avaliações • 4,9 ★ no Google</span>
+          <h2 class="section-title">O carinho de quem visita nossa casa</h2>
+          <p class="section-lead">
+            Histórias reais de clientes que escolhem a Ricardo Gusmão para o café da tarde e para os momentos mais especiais.
+          </p>
+        </div>
+
+        <div class="carousel-wrapper reveal" id="testimonialCarousel">
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack">
+              <article class="testimonial-card">
+                <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>
+                  “Simplesmente a melhor confeitaria do Santo Antônio! A torta de chocolate belga tem equilíbrio perfeito, nada enjoativa, e o cappuccino chega quentinho e super cremoso. Atendimento impecável.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar">CM</div>
+                  <div>
+                    <strong>Camila Mendes</strong>
+                    <span>Avaliação verificada no Google</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>
+                  “Encomendei o bolo de aniversário da minha mãe e foi unanimidade na festa! Lindo, delicado e com sabor de alta confeitaria. Dá para sentir o cuidado em cada detalhe da entrega.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar">RL</div>
+                  <div>
+                    <strong>Rafael Lacerda</strong>
+                    <span>Cliente de encomendas • BH</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>
+                  “Ambiente super acolhedor na Rua Leopoldina. A tartelette de limão siciliano e o croissant folhado são maravilhosos. Virou meu ponto fixo de sábado de manhã para tomar um bom café.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar">FA</div>
+                  <div>
+                    <strong>Fernanda Almeida</strong>
+                    <span>Avaliação verificada no Google</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="testimonial-card">
+                <div class="testimonial-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+                <blockquote>
+                  “Cheesecake basca dos deuses e café especial de verdade! A equipe recebe a gente com sorriso no rosto e sempre indica combinações perfeitas. Recomendo de olhos fechados.”
+                </blockquote>
+                <div class="testimonial-author">
+                  <div class="author-avatar">GS</div>
+                  <div>
+                    <strong>Gustavo Silveira</strong>
+                    <span>Avaliação verificada no Google</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Depoimento anterior">
+              <i data-lucide="chevron-left"></i>
+            </button>
+            <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Navegação de depoimentos"></div>
+            <button type="button" class="carousel-btn" id="carouselNext" aria-label="Próximo depoimento">
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Visite-nos -->
+    <section class="section visit-section" id="visite-nos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Visite-nos</span>
+          <h2 class="section-title">Esperamos você no Santo Antônio</h2>
+          <p class="section-lead">
+            Venha viver a experiência da nossa cafeteria ou faça sua encomenda diretamente pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-info reveal">
+            <div class="visit-status-bar">
+              <div class="status-pill status-pill-lg" data-live-status>
+                <span class="status-dot"></span>
+                <span class="status-text">Verificando horário...</span>
+              </div>
+              <span class="brasilia-clock" id="brasiliaClock">Horário de Brasília</span>
+            </div>
+
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <h3>Endereço</h3>
+                  <p>R. Leopoldina, 161 – Santo Antônio<br />Belo Horizonte – MG, CEP 30330-230</p>
+                  <a href="https://www.google.com/maps/search/?api=1&query=R.+Leopoldina,+161+-+Santo+Ant%C3%B4nio,+Belo+Horizonte+-+MG,+30330-230" target="_blank" rel="noopener noreferrer" class="text-link">
+                    Abrir rotas no Google Maps <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="clock"></i></div>
+                <div>
+                  <h3>Horário de Funcionamento</h3>
+                  <ul class="hours-list">
+                    <li><span>Segunda-feira</span><strong class="closed-day">Fechado</strong></li>
+                    <li><span>Terça a Sábado</span><strong>08h00 às 20h00</strong></li>
+                    <li><span>Domingo</span><strong>08h00 às 14h00</strong></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="phone"></i></div>
+                <div>
+                  <h3>WhatsApp &amp; Telefone</h3>
+                  <p>
+                    <a href="https://wa.me/5531994450218" target="_blank" rel="noopener noreferrer" class="contact-highlight">(31) 99445-0218</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="instagram"></i></div>
+                <div>
+                  <h3>Instagram Oficial</h3>
+                  <p>
+                    <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" class="contact-highlight">@ricardogusmaoconfeitaria</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-cta-row">
+              <a href="https://wa.me/5531994450218?text=Ol%C3%A1!%20Gostaria%20de%20tirar%20uma%20d%C3%BAvida%20ou%20fazer%20uma%20encomenda." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">
+                <i data-lucide="message-circle"></i>
+                <span>Falar no WhatsApp</span>
+              </a>
+              <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg">
+                <i data-lucide="instagram"></i>
+                <span>Ver Instagram</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-map reveal">
+            <iframe
+              title="Mapa da Ricardo Gusmão Confeitaria e Cafeteria - R. Leopoldina, 161, Santo Antônio, Belo Horizonte - MG"
+              src="https://www.google.com/maps?q=R.+Leopoldina,+161,+Santo+Ant%C3%B4nio,+Belo+Horizonte+-+MG,+30330-230&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Onda SVG de transição para o Footer -->
+  <div class="footer-wave" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+      <path d="M0,40 C240,95 480,0 720,45 C960,90 1200,15 1440,55 L1440,90 L0,90 Z" fill="#2D1B14"></path>
+    </svg>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand-logo brand-logo-light">
+            <span class="brand-name">Ricardo Gusmão</span>
+            <span class="brand-tagline">Confeitaria &amp; Cafeteria</span>
+          </a>
+          <p>
+            Alta confeitaria artesanal e cafés especiais no coração do Santo Antônio, Belo Horizonte. Doces feitos com técnica, ingredientes nobres e afeto.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer" aria-label="Instagram oficial">
+              <i data-lucide="instagram"></i>
+            </a>
+            <a href="https://wa.me/5531994450218" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp oficial">
+              <i data-lucide="message-circle"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#essencia">A Confeitaria</a></li>
+            <li><a href="#cardapio">Cardápio &amp; Encomendas</a></li>
+            <li><a href="#cafes">Cafés Especiais</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#avaliacoes">Avaliações</a></li>
+            <li><a href="#visite-nos">Visite-nos</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contato &amp; Horários</h4>
+          <p>R. Leopoldina, 161 – Santo Antônio<br />Belo Horizonte – MG, 30330-230</p>
+          <p><strong>Ter a Sáb:</strong> 08h00 às 20h00<br /><strong>Dom:</strong> 08h00 às 14h00 • <strong>Seg:</strong> Fechado</p>
+          <p>
+            <a href="https://wa.me/5531994450218" target="_blank" rel="noopener noreferrer">WhatsApp: (31) 99445-0218</a><br />
+            <a href="https://www.instagram.com/ricardogusmaoconfeitaria" target="_blank" rel="noopener noreferrer">Instagram: @ricardogusmaoconfeitaria</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Ricardo Gusmão Confeitaria e Cafeteria. Todos os direitos reservados.</p>
+        <p>Feito com afeto em Belo Horizonte – MG</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Drawer Lateral: Sacola de Encomendas -->
+  <div class="drawer-backdrop" id="bagBackdrop" aria-hidden="true"></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-hidden="true" aria-labelledby="bagDrawerTitle" role="dialog">
+    <div class="bag-header">
+      <div>
+        <h3 id="bagDrawerTitle">Sua Sacola de Encomenda</h3>
+        <p>Escolha os itens e envie pelo WhatsApp</p>
+      </div>
+      <button type="button" class="icon-close" id="closeBagBtn" aria-label="Fechar sacola">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="bag-body" id="bagItemsContainer"></div>
+
+    <div class="bag-footer">
+      <div class="order-type-box">
+        <span class="order-type-label">Modalidade do pedido:</span>
+        <div class="order-type-options">
+          <label class="order-radio">
+            <input type="radio" name="orderType" value="Retirada na Loja" checked />
+            <span>Retirada na Loja</span>
+          </label>
+          <label class="order-radio">
+            <input type="radio" name="orderType" value="Encomenda Programada" />
+            <span>Encomenda</span>
+          </label>
+        </div>
+        <input type="text" id="orderNotes" class="order-notes-input" placeholder="Observações (ex: data, nome ou sabor preferido)" />
+      </div>
+
+      <div class="bag-summary">
+        <span>Total estimado</span>
+        <strong id="bagTotal">R$ 0,00</strong>
+      </div>
+
+      <button type="button" class="btn btn-accent btn-full btn-lg" id="sendWhatsAppOrderBtn" disabled>
+        <i data-lucide="message-circle"></i>
+        <span>Enviar Pedido pelo WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Lightbox Modal da Galeria -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Visualização ampliada da galeria">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">
+      <i data-lucide="x"></i>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior">
+      <i data-lucide="chevron-left"></i>
+    </button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima imagem">
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- Botões Flutuantes -->
+  <div class="floating-actions">
+    <button type="button" class="fab fab-bag hidden" id="fabBagBtn" aria-label="Ver sacola de encomendas">
+      <i data-lucide="shopping-bag"></i>
+      <span class="fab-badge" id="fabBagCount">0</span>
+    </button>
+    <button type="button" class="fab fab-top" id="backToTopBtn" aria-label="Voltar ao topo">
+      <i data-lucide="arrow-up"></i>
+    </button>
+    <a href="https://wa.me/5531994450218?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Ricardo%20Gusm%C3%A3o%20Confeitaria." target="_blank" rel="noopener noreferrer" class="fab fab-whatsapp" aria-label="Conversar pelo WhatsApp">
+      <i data-lucide="message-circle"></i>
+    </a>
+  </div>
+
+  <!-- Toast de confirmação -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
